@@ -309,7 +309,7 @@ window.jailbreakSuccess = function () {
         <div class="startrow">
           <button id="run" type="button">BAŞLAT</button>
         </div>
-        <p id="sub" aria-live="polite">Jailbreak başlatmak için BAŞLAT butona basın.</p>
+        <p id="sub" aria-live="polite">Jailbreak başlatmak için "BAŞLAT" butona basın. Eğer GoldHEN aktif olmadan sayfa tekrar buraya dönerse tarayıcıdan çıkıp tekrar girin ve tekrar "BAŞLAT" butonuna basın.</p>
       </section>
 
       <section class="card home-info" id="homeInfo" aria-label="Konsol bilgileri">
@@ -1132,8 +1132,8 @@ window.jailbreakSuccess = function () {
     ac.addEventListener('progress', function (e) {
       if (e && e.total) setSub('Caching ' + Math.round(e.loaded / e.total * 100) + '%...');
     }, false);
-    ac.addEventListener('cached', function () { setSub('Çevrimdışı kullanım hazır'); }, false);
-    ac.addEventListener('noupdate', function () { setSub('Çevrimdışı kullanım hazır'); }, false);
+    ac.addEventListener('cached', function () { setSub('Çevrimdışı kullanım hazır. Jailbreak başlatmak için "BAŞLAT" butona basın. Eğer GoldHEN aktif olmadan sayfa tekrar buraya dönerse tarayıcıdan çıkıp tekrar girin ve tekrar "BAŞLAT" butonuna basın.'); }, false);
+    ac.addEventListener('noupdate', function () { setSub('Çevrimdışı kullanım hazır. Jailbreak başlatmak için "BAŞLAT" butona basın. Eğer GoldHEN aktif olmadan sayfa tekrar buraya dönerse tarayıcıdan çıkıp tekrar girin ve tekrar "BAŞLAT" butonuna basın.'); }, false);
     ac.addEventListener('updateready', function () {
       try { ac.swapCache(); } catch (e) {}
       setSub('Cache updated - Reloading...');

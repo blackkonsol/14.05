@@ -312,7 +312,7 @@ body{background:#080808!important;color:#f2f2f2!important;}
         <div class="startrow">
           <button id="b" type="button">BAŞLAT</button>
         </div>
-        <p id="sub" aria-live="polite">Jailbreak başlatmak için BAŞLAT butona basın.</p>
+        <p id="sub" aria-live="polite">Jailbreak başlatmak için "BAŞLAT" butona basın. Eğer GoldHEN aktif olmadan sayfa tekrar buraya dönerse tarayıcıdan çıkıp tekrar girin ve tekrar "BAŞLAT" butonuna basın.</p>
       </section>
 
       <section class="card home-info" id="homeInfo" aria-label="Konsol bilgileri">
@@ -2269,7 +2269,7 @@ document.getElementById("b").onclick=__go;
     elapsedFinalMs = elapsedStart ? (Date.now() - elapsedStart) : 0;
     try { sessionStorage.removeItem(START_KEY); } catch (e) {}
     if (elapsedEl) elapsedEl.textContent = formatElapsed(elapsedFinalMs);
-    if (doneLabelEl) { doneLabelEl.textContent = 'Bir hata oluştu! GoldHEN zaten aktif olabilir. Değilse sayfayı tazeleyip tekrar deneyin.'; doneLabelEl.className = 'bad'; }
+    if (doneLabelEl) { doneLabelEl.textContent = 'GoldHEN zaten aktiftir. Tarayıcıdan çıkabilirsiniz.'; doneLabelEl.className = 'bad'; }
     if (splash) splash.hidden = true;
     if (loader) loader.hidden = false;
     document.body.className = 'fail';
@@ -2396,7 +2396,7 @@ document.getElementById("b").onclick=__go;
     log.appendChild(row);
   }
   appCache.addEventListener("cached", function () {
-    note("Çevrimdışı kullanım hazır");
+    note("Çevrimdışı kullanım hazır. Jailbreak başlatmak için "BAŞLAT" butona basın. Eğer GoldHEN aktif olmadan sayfa tekrar buraya dönerse tarayıcıdan çıkıp tekrar girin ve tekrar "BAŞLAT" butonuna basın.");
   }, false);
   appCache.addEventListener("updateready", function () {
     try { appCache.swapCache(); } catch (e) {}
