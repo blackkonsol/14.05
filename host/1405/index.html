@@ -312,7 +312,7 @@ body{background:#080808!important;color:#f2f2f2!important;}
         <div class="startrow">
           <button id="b" type="button">BAŞLAT</button>
         </div>
-        <p id="sub" aria-live="polite">İnternet bağlantınızın devredışı olduğundan emin olup BAŞLAT butona basın.</p>
+        <p id="sub" aria-live="polite">Jailbreak başlatmak için BAŞLAT butona basın.</p>
       </section>
 
       <section class="card home-info" id="homeInfo" aria-label="Konsol bilgileri">
@@ -347,7 +347,7 @@ body{background:#080808!important;color:#f2f2f2!important;}
         <span class="rstep" data-step="2">2. Kırma işlemi</span>
         <span class="rstep" data-step="3">3. Tamamlandı</span>
       </div>
-      <div id="dbgStage" aria-live="polite"><div class="st-row" data-st="0"><span class="st-l"><span class="st-ic">&#9675;</span><span>WebKit yükleniyor</span></span></div><div class="st-row" data-st="1"><span class="st-l"><span class="st-ic">&#9675;</span><span>Bellek hazırlanıyor</span></span></div><div class="st-row" data-st="2"><span class="st-l"><span class="st-ic">&#9675;</span><span>İşçi başlatılıyor</span></span></div><div class="st-row" data-st="3"><span class="st-l"><span class="st-ic">&#9675;</span><span>Bellek taranıyor</span></span></div><div class="st-row" data-st="4"><span class="st-l"><span class="st-ic">&#9675;</span><span>Çekirdek hazırlanıyor</span></span></div><div class="st-row" data-st="5"><span class="st-l"><span class="st-ic">&#9675;</span><span>GoldHEN yükleniyor</span></span></div><div class="st-note">İpucu: Başarılı bir Jailbreak için İnternet bağlantınızı devredışı bırakıp deneyin.</div></div>
+      <div id="dbgStage" aria-live="polite"><div class="st-row" data-st="0"><span class="st-l"><span class="st-ic">&#9675;</span><span>WebKit yükleniyor</span></span></div><div class="st-row" data-st="1"><span class="st-l"><span class="st-ic">&#9675;</span><span>Bellek hazırlanıyor</span></span></div><div class="st-row" data-st="2"><span class="st-l"><span class="st-ic">&#9675;</span><span>İşçi başlatılıyor</span></span></div><div class="st-row" data-st="3"><span class="st-l"><span class="st-ic">&#9675;</span><span>Bellek taranıyor</span></span></div><div class="st-row" data-st="4"><span class="st-l"><span class="st-ic">&#9675;</span><span>Çekirdek hazırlanıyor</span></span></div><div class="st-row" data-st="5"><span class="st-l"><span class="st-ic">&#9675;</span><span>GoldHEN yükleniyor</span></span></div><div class="st-note">Jailbreak 15 saniyeden uzun sürerse tarayıcıdan çıkıp tekrar girin ve tekrar deneyin.</div></div>
       <p id="elapsedMsg">0s</p>
       <p id="doneLabel" aria-live="polite">DONE</p>
       <div id="successMsg" aria-live="polite">İşlem başarılı</div>
@@ -355,7 +355,7 @@ body{background:#080808!important;color:#f2f2f2!important;}
     </section>
 
     <section class="card postjb-info" id="loaderInfo" aria-label="Yükler ve konsol">
-      <p class="label">İNTERNET BAĞLANTINIZIN DEVREDIŞI OLDUĞUNDAN EMİN OLUN! İŞLEM 2 DAKİKADAN UZUN SÜRERSE SAYFAYI TAZELEYİN VEYA CİHAZI YENİDEN BAŞLATIP TEKRAR DENEYİN</p>
+      <p class="label">İŞLEM UZUN SÜRÜYORSA TARAYICIDAN ÇIKIN VE TEKRAR GİRİP TEKRAR DENEYİN</p>
       <div id="payloadList" class="hi-row">
         <div id="plGoldhen" class="hi-chip off"><span class="k">GoldHEN</span><b id="plGoldhenTag">BEKLENİYOR</b></div>
       </div>
@@ -2396,7 +2396,7 @@ document.getElementById("b").onclick=__go;
     log.appendChild(row);
   }
   appCache.addEventListener("cached", function () {
-    note("Çevrimdışı kullanım hazır - Şimdi İnternet bağlantınızı mutlaka devredışı bırakıp tekrar buraya dönün");
+    note("Çevrimdışı kullanım hazır");
   }, false);
   appCache.addEventListener("updateready", function () {
     try { appCache.swapCache(); } catch (e) {}
@@ -2409,9 +2409,9 @@ document.getElementById("b").onclick=__go;
     note("CACHE ERROR Ã¢â‚¬â€ check that cache.appcache is served as text/cache-manifest.");
   }, false);
   appCache.addEventListener("noupdate", function () {
-    note("Çevrimdışı kullanım hazır - Şimdi İnternet bağlantınızı mutlaka devredışı bırakıp tekrar buraya dönün");
+    note("Çevrimdışı kullanım hazır");
   }, false);
-  if (appCache.status === appCache.CACHED) note("Çevrimdışı kullanım hazır - Şimdi İnternet bağlantınızı mutlaka devredışı bırakıp tekrar buraya dönün");
+  if (appCache.status === appCache.CACHED) note("Çevrimdışı kullanım hazır");
   else if (appCache.status === appCache.UNCACHED) note("Waiting for the first online cache download.");
 })();
 </script>

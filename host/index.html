@@ -309,7 +309,7 @@ window.jailbreakSuccess = function () {
         <div class="startrow">
           <button id="run" type="button">BAŞLAT</button>
         </div>
-        <p id="sub" aria-live="polite">İnternet bağlantınızın devredışı olduğundan emin olup BAŞLAT butona basın.</p>
+        <p id="sub" aria-live="polite">Jailbreak başlatmak için BAŞLAT butona basın.</p>
       </section>
 
       <section class="card home-info" id="homeInfo" aria-label="Konsol bilgileri">
@@ -351,7 +351,7 @@ window.jailbreakSuccess = function () {
     </section>
 
     <section class="card postjb-info" id="loaderInfo" aria-label="Yükler ve konsol">
-      <p class="label">İNTERNET BAĞLANTINIZIN DEVREDIŞI OLDUĞUNDAN EMİN OLUN! İŞLEM 2 DAKİKADAN UZUN SÜRERSE SAYFAYI TAZELEYİN VEYA CİHAZI YENİDEN BAŞLATIP TEKRAR DENEYİN</p>
+      <p class="label">İŞLEM BAŞARILI OLMAZSA TARAYICIDAN ÇIKIP TEKRAR GİRİN VE TEKRAR DENEYİN</p>
       <div id="payloadList" class="hi-row">
         <div id="plGoldhen" class="hi-chip off"><span class="k">GoldHEN</span><b id="plGoldhenTag">BEKLENİYOR</b></div>
       </div>
@@ -1132,8 +1132,8 @@ window.jailbreakSuccess = function () {
     ac.addEventListener('progress', function (e) {
       if (e && e.total) setSub('Caching ' + Math.round(e.loaded / e.total * 100) + '%...');
     }, false);
-    ac.addEventListener('cached', function () { setSub('Çevrimdışı kullanım hazır - Şimdi İnternet bağlantınızı mutlaka devredışı bırakıp tekrar buraya dönün'); }, false);
-    ac.addEventListener('noupdate', function () { setSub('Çevrimdışı kullanım hazır - Şimdi İnternet bağlantınızı mutlaka devredışı bırakıp tekrar buraya dönün'); }, false);
+    ac.addEventListener('cached', function () { setSub('Çevrimdışı kullanım hazır'); }, false);
+    ac.addEventListener('noupdate', function () { setSub('Çevrimdışı kullanım hazır'); }, false);
     ac.addEventListener('updateready', function () {
       try { ac.swapCache(); } catch (e) {}
       setSub('Cache updated - Reloading...');
